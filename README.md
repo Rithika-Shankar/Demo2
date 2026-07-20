@@ -19,6 +19,12 @@ Create the project repository, protected main branch, issue templates and first 
 - Merged the feature branch into `main`
 - Verified the Git commit history
 
+## Progress
+
+- Repository initialized
+- Feature branch created
+- First commit completed
+
 ## Concepts Learned
 
 - Repository initialization
